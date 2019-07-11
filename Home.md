@@ -1,4 +1,4 @@
-Welcome to the PowerShell wiki!
+Welcome to the PowerShell wiki!  
 pull.ps1 & push.ps1 копирование с сетевого диска на локальный и наоборот (аналог гита), CLI.  
 menu_kill.ps1 менюшка с приложениями ,которые потребляют много памяти, CLI.  
 kill_all_process.ps1 удаление экземпляров приложений по имени, CLI.  
